@@ -4,9 +4,28 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: #000;
-  color: #fff;
+  background: #fbf7f1;
+  color: #17282c;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+img,
+video {
+  max-width: 100%;
+  display: block;
 }

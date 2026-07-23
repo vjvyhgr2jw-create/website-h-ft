@@ -4,21 +4,21 @@ import "./globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "500", "600"],
   variable: "--font-inter",
 });
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
-  weight: ["400"],
+  weight: ["400", "500", "600"],
   style: ["normal", "italic"],
   variable: "--font-playfair",
 });
 
 export const metadata: Metadata = {
-  title: "The Méridien 41 — Verlaine, Geneva",
+  title: "Höft Immobilien — Ferienimmobilien an der Ostsee",
   description:
-    "The Méridien 41 in 18-karat rose gold. A century of Swiss watchmaking mastery, from the Maison Verlaine.",
+    "Höft Immobilien vermittelt, vermietet und verwaltet exklusive Ferienimmobilien auf Rügen, Fehmarn und an der Lübecker Bucht. Persönlich betreut, seit 1991.",
 };
 
 export default function RootLayout({
@@ -27,7 +27,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="de">
       <body className={`${inter.variable} ${playfair.variable}`}>
         {children}
       </body>
