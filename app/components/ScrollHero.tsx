@@ -3,7 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 
-const FRAME_COUNT = Number(process.env.NEXT_PUBLIC_FRAME_COUNT ?? 0);
+// Matches the committed frame sequence in public/frames/ (frame_0001.jpg .. frame_0120.jpg).
+const FRAME_COUNT = 120;
 
 function frameSrc(index: number) {
   const n = String(index + 1).padStart(4, "0");
