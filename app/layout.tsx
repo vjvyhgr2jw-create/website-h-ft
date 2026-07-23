@@ -4,21 +4,36 @@ import "./globals.css";
 
 const inter = Inter({
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "500", "600"],
   variable: "--font-inter",
 });
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
-  weight: ["400"],
+  weight: ["400", "500", "600"],
   style: ["normal", "italic"],
   variable: "--font-playfair",
 });
 
 export const metadata: Metadata = {
-  title: "The Méridien 41 — Verlaine, Geneva",
+  title: "Höft Immobilien — Ihr Zuhause an der Ostseeküste",
   description:
-    "The Méridien 41 in 18-karat rose gold. A century of Swiss watchmaking mastery, from the Maison Verlaine.",
+    "Höft Immobilien in Alt-Mölln: Verkauf, Vermietung, Finanzierungsvermittlung und exklusive Ferienwohnungen im Herzogtum Lauenburg, nahe Ostsee und Möllner Seenlandschaft. Persönliche Beratung mit Tradition seit 1991.",
+  keywords: [
+    "Höft Immobilien",
+    "Immobilienmakler Mölln",
+    "Immobilien Ostsee",
+    "Ferienwohnung Ostsee",
+    "Herzogtum Lauenburg",
+    "immowelt Partner",
+  ],
+  openGraph: {
+    title: "Höft Immobilien — Ihr Zuhause an der Ostseeküste",
+    description:
+      "Verkauf, Vermietung, Finanzierung und exklusive Ferienwohnungen im Herzogtum Lauenburg – persönlich beraten von Kristin Höft-Hartmann und Selina Schäfer.",
+    locale: "de_DE",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -27,7 +42,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="de">
       <body className={`${inter.variable} ${playfair.variable}`}>
         {children}
       </body>
